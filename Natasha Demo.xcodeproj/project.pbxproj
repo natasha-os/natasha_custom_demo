@@ -6,6 +6,14 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		CA51D0D42F67FC5500E63FFC /* OneSignalNotificationServiceExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = CA51D0CD2F67FC5500E63FFC /* OneSignalNotificationServiceExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		CA51D0DC2F67FD6500E63FFC /* OneSignalExtension in Frameworks */ = {isa = PBXBuildFile; productRef = CA51D0DB2F67FD6500E63FFC /* OneSignalExtension */; };
+		CA51D0DE2F67FD6500E63FFC /* OneSignalFramework in Frameworks */ = {isa = PBXBuildFile; productRef = CA51D0DD2F67FD6500E63FFC /* OneSignalFramework */; };
+		CA51D0E02F67FD6500E63FFC /* OneSignalInAppMessages in Frameworks */ = {isa = PBXBuildFile; productRef = CA51D0DF2F67FD6500E63FFC /* OneSignalInAppMessages */; };
+		CA51D0E22F67FD6500E63FFC /* OneSignalLocation in Frameworks */ = {isa = PBXBuildFile; productRef = CA51D0E12F67FD6500E63FFC /* OneSignalLocation */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		CA51D0AA2F67FBB400E63FFC /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -21,13 +29,45 @@
 			remoteGlobalIDString = CA51D09B2F67FBB300E63FFC;
 			remoteInfo = "Natasha Demo";
 		};
+		CA51D0D22F67FC5500E63FFC /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = CA51D0942F67FBB300E63FFC /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = CA51D0CC2F67FC5500E63FFC;
+			remoteInfo = OneSignalNotificationServiceExtension;
+		};
 /* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		CA51D0D92F67FC5500E63FFC /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				CA51D0D42F67FC5500E63FFC /* OneSignalNotificationServiceExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
 		CA51D09C2F67FBB300E63FFC /* Natasha Demo.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Natasha Demo.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 		CA51D0A92F67FBB400E63FFC /* Natasha DemoTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Natasha DemoTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
 		CA51D0B32F67FBB400E63FFC /* Natasha DemoUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Natasha DemoUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		CA51D0CD2F67FC5500E63FFC /* OneSignalNotificationServiceExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = OneSignalNotificationServiceExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		CA51D0D82F67FC5500E63FFC /* Exceptions for "OneSignalNotificationServiceExtension" folder in "OneSignalNotificationServiceExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = CA51D0CC2F67FC5500E63FFC /* OneSignalNotificationServiceExtension */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		CA51D09E2F67FBB300E63FFC /* Natasha Demo */ = {
@@ -45,6 +85,14 @@
 			path = "Natasha DemoUITests";
 			sourceTree = "<group>";
 		};
+		CA51D0CE2F67FC5500E63FFC /* OneSignalNotificationServiceExtension */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				CA51D0D82F67FC5500E63FFC /* Exceptions for "OneSignalNotificationServiceExtension" folder in "OneSignalNotificationServiceExtension" target */,
+			);
+			path = OneSignalNotificationServiceExtension;
+			sourceTree = "<group>";
+		};
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -52,6 +100,9 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				CA51D0E02F67FD6500E63FFC /* OneSignalInAppMessages in Frameworks */,
+				CA51D0E22F67FD6500E63FFC /* OneSignalLocation in Frameworks */,
+				CA51D0DE2F67FD6500E63FFC /* OneSignalFramework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -69,6 +120,14 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		CA51D0CA2F67FC5500E63FFC /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CA51D0DC2F67FD6500E63FFC /* OneSignalExtension in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
@@ -78,6 +137,7 @@
 				CA51D09E2F67FBB300E63FFC /* Natasha Demo */,
 				CA51D0AC2F67FBB400E63FFC /* Natasha DemoTests */,
 				CA51D0B62F67FBB400E63FFC /* Natasha DemoUITests */,
+				CA51D0CE2F67FC5500E63FFC /* OneSignalNotificationServiceExtension */,
 				CA51D09D2F67FBB300E63FFC /* Products */,
 			);
 			sourceTree = "<group>";
@@ -88,6 +148,7 @@
 				CA51D09C2F67FBB300E63FFC /* Natasha Demo.app */,
 				CA51D0A92F67FBB400E63FFC /* Natasha DemoTests.xctest */,
 				CA51D0B32F67FBB400E63FFC /* Natasha DemoUITests.xctest */,
+				CA51D0CD2F67FC5500E63FFC /* OneSignalNotificationServiceExtension.appex */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -102,16 +163,21 @@
 				CA51D0982F67FBB300E63FFC /* Sources */,
 				CA51D0992F67FBB300E63FFC /* Frameworks */,
 				CA51D09A2F67FBB300E63FFC /* Resources */,
+				CA51D0D92F67FC5500E63FFC /* Embed Foundation Extensions */,
 			);
 			buildRules = (
 			);
 			dependencies = (
+				CA51D0D32F67FC5500E63FFC /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
 				CA51D09E2F67FBB300E63FFC /* Natasha Demo */,
 			);
 			name = "Natasha Demo";
 			packageProductDependencies = (
+				CA51D0DD2F67FD6500E63FFC /* OneSignalFramework */,
+				CA51D0DF2F67FD6500E63FFC /* OneSignalInAppMessages */,
+				CA51D0E12F67FD6500E63FFC /* OneSignalLocation */,
 			);
 			productName = "Natasha Demo";
 			productReference = CA51D09C2F67FBB300E63FFC /* Natasha Demo.app */;
@@ -163,6 +229,29 @@
 			productReference = CA51D0B32F67FBB400E63FFC /* Natasha DemoUITests.xctest */;
 			productType = "com.apple.product-type.bundle.ui-testing";
 		};
+		CA51D0CC2F67FC5500E63FFC /* OneSignalNotificationServiceExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CA51D0D52F67FC5500E63FFC /* Build configuration list for PBXNativeTarget "OneSignalNotificationServiceExtension" */;
+			buildPhases = (
+				CA51D0C92F67FC5500E63FFC /* Sources */,
+				CA51D0CA2F67FC5500E63FFC /* Frameworks */,
+				CA51D0CB2F67FC5500E63FFC /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				CA51D0CE2F67FC5500E63FFC /* OneSignalNotificationServiceExtension */,
+			);
+			name = OneSignalNotificationServiceExtension;
+			packageProductDependencies = (
+				CA51D0DB2F67FD6500E63FFC /* OneSignalExtension */,
+			);
+			productName = OneSignalNotificationServiceExtension;
+			productReference = CA51D0CD2F67FC5500E63FFC /* OneSignalNotificationServiceExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
@@ -184,6 +273,9 @@
 						CreatedOnToolsVersion = 26.0.1;
 						TestTargetID = CA51D09B2F67FBB300E63FFC;
 					};
+					CA51D0CC2F67FC5500E63FFC = {
+						CreatedOnToolsVersion = 26.0.1;
+					};
 				};
 			};
 			buildConfigurationList = CA51D0972F67FBB300E63FFC /* Build configuration list for PBXProject "Natasha Demo" */;
@@ -195,6 +287,9 @@
 			);
 			mainGroup = CA51D0932F67FBB300E63FFC;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				CA51D0DA2F67FD6500E63FFC /* XCRemoteSwiftPackageReference "OneSignal-XCFramework" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = CA51D09D2F67FBB300E63FFC /* Products */;
 			projectDirPath = "";
@@ -203,6 +298,7 @@
 				CA51D09B2F67FBB300E63FFC /* Natasha Demo */,
 				CA51D0A82F67FBB400E63FFC /* Natasha DemoTests */,
 				CA51D0B22F67FBB400E63FFC /* Natasha DemoUITests */,
+				CA51D0CC2F67FC5500E63FFC /* OneSignalNotificationServiceExtension */,
 			);
 		};
 /* End PBXProject section */
@@ -223,6 +319,13 @@
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 		CA51D0B12F67FBB400E63FFC /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CA51D0CB2F67FC5500E63FFC /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -253,6 +356,13 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		CA51D0C92F67FC5500E63FFC /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
@@ -265,6 +375,11 @@
 			isa = PBXTargetDependency;
 			target = CA51D09B2F67FBB300E63FFC /* Natasha Demo */;
 			targetProxy = CA51D0B42F67FBB400E63FFC /* PBXContainerItemProxy */;
+		};
+		CA51D0D32F67FC5500E63FFC /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = CA51D0CC2F67FC5500E63FFC /* OneSignalNotificationServiceExtension */;
+			targetProxy = CA51D0D22F67FC5500E63FFC /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
 
@@ -395,11 +510,13 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "Natasha Demo/Natasha Demo.entitlements";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = J3J28YJX9L;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Natasha-Demo-Info.plist";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -427,11 +544,13 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "Natasha Demo/Natasha Demo.entitlements";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = J3J28YJX9L;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Natasha-Demo-Info.plist";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -538,6 +657,66 @@
 			};
 			name = Release;
 		};
+		CA51D0D62F67FC5500E63FFC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = OneSignalNotificationServiceExtension/OneSignalNotificationServiceExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = J3J28YJX9L;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = OneSignalNotificationServiceExtension/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = OneSignalNotificationServiceExtension;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.6;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.demo-developer-live.Natasha-Demo.OneSignalNotificationServiceExtension";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		CA51D0D72F67FC5500E63FFC /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = OneSignalNotificationServiceExtension/OneSignalNotificationServiceExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = J3J28YJX9L;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = OneSignalNotificationServiceExtension/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = OneSignalNotificationServiceExtension;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.6;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.demo-developer-live.Natasha-Demo.OneSignalNotificationServiceExtension";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
@@ -577,7 +756,50 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
+		CA51D0D52F67FC5500E63FFC /* Build configuration list for PBXNativeTarget "OneSignalNotificationServiceExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CA51D0D62F67FC5500E63FFC /* Debug */,
+				CA51D0D72F67FC5500E63FFC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		CA51D0DA2F67FD6500E63FFC /* XCRemoteSwiftPackageReference "OneSignal-XCFramework" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/OneSignal/OneSignal-XCFramework";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 5.5.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		CA51D0DB2F67FD6500E63FFC /* OneSignalExtension */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = CA51D0DA2F67FD6500E63FFC /* XCRemoteSwiftPackageReference "OneSignal-XCFramework" */;
+			productName = OneSignalExtension;
+		};
+		CA51D0DD2F67FD6500E63FFC /* OneSignalFramework */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = CA51D0DA2F67FD6500E63FFC /* XCRemoteSwiftPackageReference "OneSignal-XCFramework" */;
+			productName = OneSignalFramework;
+		};
+		CA51D0DF2F67FD6500E63FFC /* OneSignalInAppMessages */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = CA51D0DA2F67FD6500E63FFC /* XCRemoteSwiftPackageReference "OneSignal-XCFramework" */;
+			productName = OneSignalInAppMessages;
+		};
+		CA51D0E12F67FD6500E63FFC /* OneSignalLocation */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = CA51D0DA2F67FD6500E63FFC /* XCRemoteSwiftPackageReference "OneSignal-XCFramework" */;
+			productName = OneSignalLocation;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = CA51D0942F67FBB300E63FFC /* Project object */;
 }
